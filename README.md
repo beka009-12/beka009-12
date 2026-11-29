@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Beka 👋</h1>
+<h1 align="center">Hi, I'm Bekbol 👋</h1>
 <p align="center">
   Frontend / Full-stack developer from Bishkek, Kyrgyzstan · member of <b>Motion Community</b>
 </p>
