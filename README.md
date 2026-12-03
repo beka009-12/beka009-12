@@ -10,7 +10,7 @@
 - I build web apps with **Next.js, React and TypeScript** — from landing pages to dashboards and marketplaces
 - On the backend I work with **Node.js (Express, Bun), PostgreSQL and Prisma**
 - I care about type safety, Server Components, smooth UI motion and clean deploys
-- Currently building **Jol** — a tourism platform for Kyrgyzstan with an AI guide
+- Currently building **TokyoBrand** — an online store for original clothing and sneakers from Tokyo with delivery to Bishkek
 
 ### Tech stack
 
@@ -45,11 +45,9 @@
 
 | Project | What it is | Stack | Links |
 |---|---|---|---|
-| **Jol** | Tourism platform for Kyrgyzstan: tour agencies, stays, food and places in one catalog, AI guide, place recognition by photo, trip safety data | Next.js, TanStack Query, next-intl, shadcn/ui, Tailwind | [Live](https://jol-sigma.vercel.app) · [Code](https://github.com/beka009-12/jol) |
+| **TokyoBrand** | Online store for original clothing, shoes and accessories from Tokyo shops (ZARA, UNIQLO, Nike, adidas, ASICS, Onitsuka Tiger) with delivery to Bishkek: catalog with filters, brand pages, cart, checkout, order tracking by link, order confirmation via WhatsApp / Telegram. Built from a Figma design on top of a Django REST API, with a BFF proxy that keeps JWT in httpOnly cookies | Next.js 16 (PPR, `use cache`), React 19, TypeScript, Tailwind CSS 4, orval, axios, Motion, Bun | [Live](https://www.tokyobrand.kg/) · Private repo |
 | **Kerben Travel** | Travel agency website: tours across Kyrgyzstan and abroad, destinations map, hotels, booking | Next.js 16, MapLibre GL, Zustand, FastAPI backend | [Live](https://kerben.vercel.app) · [Code](https://github.com/beka009-12/kerben) |
-| **Mektep** | Teacher attendance system: check-in only on school territory, director dashboard, account management, temporary PIN codes | Next.js (full-stack), PostgreSQL, Prisma, iron-session, next-intl | [Live](https://school-web-flame-nine.vercel.app) · [Code](https://github.com/beka009-12/school-web) |
 | **Motion Community** | Website of the Bishkek developer community: hiring vetted frontend, backend and AI/ML specialists, web systems and Telegram bots for clients | Next.js, GSAP, Lenis, Motion, Zod | [Live](https://community-client-nu.vercel.app) · [Code](https://github.com/beka009-12/community-client) |
-| **Zest** | E-commerce marketplace: product catalog, cart, favorites, orders, Google sign-in | Next.js, TanStack Query, Zustand, React Hook Form, Swiper | [Code](https://github.com/beka009-12/shop) |
 
 ---
 
