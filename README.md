@@ -46,7 +46,8 @@
 | Project | What it is | Stack | Links |
 |---|---|---|---|
 | **TokyoBrand** | Online store for original clothing, shoes and accessories from Tokyo shops (ZARA, UNIQLO, Nike, adidas, ASICS, Onitsuka Tiger) with delivery to Bishkek: catalog with filters, brand pages, cart, checkout, order tracking by link, order confirmation via WhatsApp / Telegram. Built from a Figma design on top of a Django REST API, with a BFF proxy that keeps JWT in httpOnly cookies | Next.js 16 (PPR, `use cache`), React 19, TypeScript, Tailwind CSS 4, orval, axios, Motion, Bun | [Live](https://www.tokyobrand.kg/) · Private repo |
-| **Kerben Travel** | Travel agency website: tours across Kyrgyzstan and abroad, destinations map, hotels, booking | Next.js 16, MapLibre GL, Zustand, FastAPI backend | [Live](https://kerben.vercel.app) · [Code](https://github.com/beka009-12/kerben) |
+| **Kerben Travel** | Travel agency website: tours across Kyrgyzstan and abroad, destinations map, hotels, booking | Next.js 16, MapLibre GL, Zustand, FastAPI backend | [Live](https://kerben.vercel.app) ·  Private repo
+|
 | **Motion Community** | Website of the Bishkek developer community: hiring vetted frontend, backend and AI/ML specialists, web systems and Telegram bots for clients | Next.js, GSAP, Lenis, Motion, Zod | [Live](https://community-client-nu.vercel.app) · [Code](https://github.com/beka009-12/community-client) |
 
 ---
